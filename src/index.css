@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'KoHo';
+  src: url('/fonts/KoHo-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'KoHo';
+  src: url('/fonts/KoHo-BoldItalic.ttf');
+  font-weight: 700;
+  font-style: italic;
+}
+
+* {
+  font-family: 'KoHo', sans-serif;
+}
